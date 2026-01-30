@@ -1,0 +1,116 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Hamburger Menu
+.hamburger {
+  cursor: pointer;
+  width: 24px;
+  height: 24px;
+  transition: all 0.25s;
+  position: relative;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 24px;
+  height: 2px;
+  background: #000;
+  transform: rotate(0);
+  transition: all 0.5s;
+}
+
+.hamburger-middle {
+  transform: translateY(7px);
+}
+
+.hamburger-bottom {
+  transform: translateY(14px);
+}
+
+.open {
+  transform: rotate(90deg);
+  transform: translateY(0px);
+}
+
+.open .hamburger-top {
+  transform: rotate(45deg) translateY(6px) translate(6px);
+}
+
+.open .hamburger-middle {
+  display: none;
+}
+
+.open .hamburger-bottom {
+  transform: rotate(-45deg) translateY(6px) translate(-6px);
+} */
+
+.section-container {
+}
+
+.gallery-item {
+  @apply relative w-full bg-white overflow-hidden;
+}
+
+.desktop-image {
+  @apply hidden md:block group-hover:scale-110 duration-300 transition-transform mx-auto w-full;
+}
+
+.mobile-image {
+  @apply md:hidden duration-300 transition-transform mx-auto w-full;
+}
+
+.item-gradient {
+  @apply absolute top-0 left-0 right-0 bottom-0 bg-gradient-to-b from-transparent to-black/40 group-hover:from-white/70 group-hover:to-white/70 w-full h-full duration-300 transition-all;
+}
+
+.item-text {
+  @apply absolute w-44 left-0 md:right-0 bottom-6 md:bottom-10 text-2xl md:text-2xl text-white group-hover:text-black uppercase md:text-left duration-300 transition-all group-hover:scale-110 px-6  py-0;
+}
+
+.btn {
+  @apply px-8 py-2  uppercase font-alata tracking-widest border-2 border-black font-bold hover:bg-black hover:text-white mt-6;
+}
+
+.footer-link-underline {
+  @apply border-black border-b group-hover:border-blue-50 mx-1;
+}
+
+/* Hamburger */
+.hamburger {
+  @apply transition-all duration-500;
+}
+
+.hamburger-top,
+.hamburger-middle,
+.hamburger-bottom {
+  @apply absolute right-0 left-0 transition-all duration-500 w-full bg-white h-0.5 block;
+}
+
+.hamburger-middle {
+  @apply top-[8px];
+}
+
+.hamburger-bottom {
+  @apply top-[16px];
+}
+
+.open {
+  @apply rotate-[90deg];
+}
+
+.open .hamburger-top {
+  @apply rotate-[45deg] translate-y-[8px];
+}
+
+.open .hamburger-bottom {
+  @apply -rotate-[45deg] -translate-y-[8px];
+}
+
+.open .hamburger-middle {
+  @apply opacity-0;
+}
